@@ -1,0 +1,14 @@
+# rules/claims-adjudication-sla.yaml (v2026.12)
+policy_pack: gecx-auto-claims-fasttrack-v3
+three_way_docai_match:
+  require_vin_exact_match: true
+  min_ocr_confidence: 0.55
+fast_track_settlement_tier:
+  max_gross_estimate_usd: 5000.00
+  require_certified_drp_shop: true
+  require_non_fault_police_report: true
+  settlement_sla_hours: 48
+  standard_sla_business_days: 5
+subrogation_auto_trigger:
+  insured_fault_pct_max: 0
+  recover_deductible_for_insured: true
