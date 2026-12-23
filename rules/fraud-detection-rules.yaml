@@ -1,0 +1,11 @@
+# rules/fraud-detection-rules.yaml (v2026.12)
+policy_pack: gecx-card-fraud-shield-v4
+cnp_foreign_high_risk:
+  risk_score_threshold: 0.85
+  require_3ds2: true
+  auto_freeze_pan: true
+  preserve_verified_apple_pay_tokens: true
+  provisional_credit_sla_hours: 24
+contagion_safety_audit:
+  safe_channels: [APPLE_PAY_NFC, EMV_CHIP_ARQC, VISA_NETWORK_TOKEN, 3DS2_BIOMETRIC]
+  max_safe_risk_score: 0.10
