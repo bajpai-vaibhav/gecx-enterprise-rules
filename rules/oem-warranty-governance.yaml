@@ -1,0 +1,24 @@
+# Apex Mobility OEM Autonomous Warranty & Recall Governance Rules (v2026.12)
+policy_pack: apex-oem-warranty-recall-v1
+coverage_and_goodwill:
+  maintenance_interval_km: 10000
+  maintenance_grace_km: 1500
+  goodwill_max_overage_km: 1000
+  goodwill_max_overage_days: 30
+  goodwill_requires_human_approver: true
+adjudication_thresholds:
+  require_3c_narrative: true
+  require_verified_evidence_docai: true
+  high_value_hitl_threshold_usd: 9000.00
+  block_erp_payable_above_authorization: true
+fraud_and_anomaly_guardrails:
+  auto_deny_permitted: false
+  dealer_monthly_volume_zscore_alert: 2.2
+  verify_distinct_part_before_duplicate_flag: true
+recall_campaign_atp:
+  promise_based_scheduling_mandatory: true
+  auto_create_jira_inc_on_dealer_stockout: true
+  default_pdc_hub: PDC-NORTHEAST-EWR
+supplier_recovery:
+  default_supplier_recourse_pct: 65.0
+  require_lot_trace_and_failed_part_tag: true
