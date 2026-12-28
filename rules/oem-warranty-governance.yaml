@@ -1,5 +1,5 @@
-# Apex Mobility OEM Autonomous Warranty & Recall Governance Rules (v2026.12)
-policy_pack: apex-oem-warranty-recall-v1
+# Apex Mobility OEM Autonomous Warranty Governance Rules (v2026.12-pure-warranty)
+policy_pack: apex-oem-warranty-v2
 coverage_and_goodwill:
   maintenance_interval_km: 10000
   maintenance_grace_km: 1500
@@ -15,10 +15,6 @@ fraud_and_anomaly_guardrails:
   auto_deny_permitted: false
   dealer_monthly_volume_zscore_alert: 2.2
   verify_distinct_part_before_duplicate_flag: true
-recall_campaign_atp:
-  promise_based_scheduling_mandatory: true
-  auto_create_jira_inc_on_dealer_stockout: true
-  default_pdc_hub: PDC-NORTHEAST-EWR
 supplier_recovery:
   default_supplier_recourse_pct: 65.0
   require_lot_trace_and_failed_part_tag: true
