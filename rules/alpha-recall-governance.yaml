@@ -1,0 +1,30 @@
+# UNIQUE Alpha Automotive — Recall Governance Rules (UAA-RC-2026-001 | NHTSA 26V-841-118)
+policy_pack: unique-alpha-recall-v1
+campaign:
+  recall_id: UAA-RC-2026-001
+  nhtsa_ref: 26V-841-118
+  model: UNO SUV - Alpha Model (MY2025)
+  affected_fuel_tank_batch: 05062025-1
+  remedy_part: UA-FT-ALPHA-25R
+  labor_hours: 2.5
+  customer_charge_usd: 0.0
+safety_triage:
+  fuel_smell_or_leak_action: DO_NOT_DRIVE_FREE_FLATBED_TOW
+  telematics_dtc_trigger: P0463
+  active_fire_or_smoke_action: CALL_911_IMMEDIATELY
+scheduling_and_mobility:
+  exclude_suspended_audit_dealers: true
+  max_pickup_radius_miles: 40
+  loaner_or_rideshare_part_wait_days: 5
+  loaner_or_rideshare_repair_days: 1
+wms_and_erp_replenishment:
+  dealer_available_threshold: 10
+  dealer_target_stock: 40
+  require_dealer_parts_manager_concurrence: true
+  concurrence_reminder_hours: 24
+  concurrence_cwm_escalation_hours: 48
+reimbursement_and_compliance:
+  prior_repair_human_approval_threshold_usd: 2000.00
+  mandatory_pressure_leak_test: true
+  mandatory_defective_core_quarantine: CW-DET
+  nhtsa_quarterly_reporting: 49_CFR_Part_573_7
