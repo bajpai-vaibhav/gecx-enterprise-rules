@@ -1,0 +1,19 @@
+# Apex FMCG Retail Warranty & Claims Governance Policy-as-Code (v2026.12)
+policy_pack: apex-fmcg-warranty-v1
+isolation: separate-from-oem-warranty
+auth_model:
+  consumer_p01: guest_no_login_required
+  all_other_roles_p02_to_p11: chat_id_plus_otp_session_token
+  safety_g02_bypass: true
+  urgent_recall_alert_bypass: true
+policies:
+  G01: { window_days: 30, receipt_or_batch_photo: true, max_refunds_per_90d: 2, auto_approve_usd: 25.00 }
+  G02: { window_days: 0, qa_escalation_sla_hours: 24, sample_retention_required: true }
+  R01: { window_days: 2, pod_notation_required: true, photos_required: true, auto_approve_usd: 5000.00 }
+  R02: { window_days: 3, asn_grn_variance_required: true }
+  R03: { window_days: 30, quarterly_cap_pct: 1.5, destruction_cert_required: true }
+  T01: { window_days: 60, scan_proof_required: true }
+governance:
+  never_auto_deny_fraud: true
+  recall_notification_sla_hours: 4
+  maker_checker_policy_changes: github_issue_required
